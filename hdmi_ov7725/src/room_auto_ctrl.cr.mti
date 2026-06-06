@@ -1,0 +1,8 @@
+D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl_tb.v {1 {vlog -work work -vopt -stats=none D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl_tb.v
+Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+-- Compiling module room_auto_ctrl_tb
+
+Top level modules:
+	room_auto_ctrl_tb
+
+} {} {}}

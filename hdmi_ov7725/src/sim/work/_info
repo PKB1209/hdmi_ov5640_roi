@@ -1,0 +1,106 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/modeltech64_10.6d/examples
+T_opt
+!s110 1766557816
+VSGdXfKWYo4]n@2l^52YEL2
+04 14 4 work DVP_Capture_tb fast 0
+=1-60189548d0ad-694b8878-ca-2e2c
+o-quiet -auto_acc_if_foreign -work work -L gw5a -Lf gw5a +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;10.6d;65
+R0
+vDVP_Capture
+Z2 !s110 1766557663
+!i10b 1
+!s100 fX_Ug[?WMgfWIz?7Z[Sz<0
+I<HR:f<DMDN9c?6UTMQB9m1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 dD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/sim
+w1682304248
+8D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+FD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+L0 18
+Z5 OL;L;10.6d;65
+r1
+!s85 0
+31
+Z6 !s108 1766557663.000000
+!s107 D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v|
+!i113 0
+Z7 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@d@v@p_@capture
+vDVP_Capture_tb
+R2
+!i10b 1
+!s100 0[=d5NlG6bCQ5`i:NTUJ82
+I3B<KcMEY28_TzoUY?3f392
+R3
+R4
+w1658962606
+8D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v
+FD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v
+L0 20
+R5
+r1
+!s85 0
+31
+R6
+!s107 D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v|
+!i113 0
+R7
+R1
+n@d@v@p_@capture_tb
+vroi_osd_box_4
+Z8 !s110 1766720795
+!i10b 1
+!s100 233K<U8cSI_W]dJ7@IB660
+I?Q0QC97<BSzi]?Noc2FQo3
+R3
+R4
+w1765775310
+8D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/vga/roi_osd_box_4.v
+FD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/vga/roi_osd_box_4.v
+L0 1
+R5
+r1
+!s85 0
+31
+Z9 !s108 1766720795.000000
+!s107 D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/vga/roi_osd_box_4.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/vga/roi_osd_box_4.v|
+!i113 0
+R7
+R1
+vroi_osd_box_4_tb
+R8
+!i10b 1
+!s100 ?3JcdiXYDXel[nbW9W?[Y1
+INdAJQomUX;Nm5I<e?M;771
+R3
+R4
+w1766720708
+8D:\DATN\do_an\hdmi_ov7725_roi_detect_room_bg_relay\hdmi_ov7725\src\vga\roi_osd_box_4_tb.v
+FD:\DATN\do_an\hdmi_ov7725_roi_detect_room_bg_relay\hdmi_ov7725\src\vga\roi_osd_box_4_tb.v
+L0 3
+R5
+r1
+!s85 0
+31
+R9
+!s107 D:\DATN\do_an\hdmi_ov7725_roi_detect_room_bg_relay\hdmi_ov7725\src\vga\roi_osd_box_4_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:\DATN\do_an\hdmi_ov7725_roi_detect_room_bg_relay\hdmi_ov7725\src\vga\roi_osd_box_4_tb.v|
+!i113 0
+R7
+R1

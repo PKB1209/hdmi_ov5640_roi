@@ -1,0 +1,43 @@
+onerror {resume}
+quietly WaveActivateNextPane {} 0
+add wave -noupdate -expand -group Input -color Yellow -radix unsigned /DVP_Capture_tb/DVP_Capture/Rst_n
+add wave -noupdate -expand -group Input -color Yellow -radix unsigned /DVP_Capture_tb/DVP_Capture/PCLK
+add wave -noupdate -expand -group Input -color Blue /DVP_Capture_tb/DVP_Capture/Vsync
+add wave -noupdate -expand -group Input -color Blue /DVP_Capture_tb/DVP_Capture/Href
+add wave -noupdate -expand -group Input -color Cyan /DVP_Capture_tb/DVP_Capture/Data
+add wave -noupdate -expand -group Output -color {Spring Green} /DVP_Capture_tb/DVP_Capture/ImageState
+add wave -noupdate -expand -group Output -color {Spring Green} /DVP_Capture_tb/DVP_Capture/DataValid
+add wave -noupdate -expand -group Output -color Magenta /DVP_Capture_tb/DVP_Capture/DataPixel
+add wave -noupdate -expand -group Output -color {Spring Green} /DVP_Capture_tb/DVP_Capture/DataHs
+add wave -noupdate -expand -group Output -color {Spring Green} /DVP_Capture_tb/DVP_Capture/DataVs
+add wave -noupdate -expand -group Output -color White -radix unsigned /DVP_Capture_tb/DVP_Capture/Xaddr
+add wave -noupdate -expand -group Output -color White -radix unsigned /DVP_Capture_tb/DVP_Capture/Yaddr
+add wave -noupdate -expand -group Signal -color Blue /DVP_Capture_tb/DVP_Capture/r_Vsync
+add wave -noupdate -expand -group Signal -color Blue /DVP_Capture_tb/DVP_Capture/r_Href
+add wave -noupdate -expand -group Signal -color Cyan -radix binary /DVP_Capture_tb/DVP_Capture/r_Data
+add wave -noupdate -expand -group Signal -color Magenta -radix binary /DVP_Capture_tb/DVP_Capture/r_DataPixel
+add wave -noupdate -expand -group Signal /DVP_Capture_tb/DVP_Capture/r_DataValid
+add wave -noupdate -expand -group Signal /DVP_Capture_tb/DVP_Capture/r_DataHs
+add wave -noupdate -expand -group Signal /DVP_Capture_tb/DVP_Capture/r_DataVs
+add wave -noupdate -expand -group Signal -color White -radix unsigned -childformat {{{/DVP_Capture_tb/DVP_Capture/Hcount[11]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[10]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[9]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[8]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[7]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[6]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[5]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[4]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[3]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[2]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[1]} -radix unsigned} {{/DVP_Capture_tb/DVP_Capture/Hcount[0]} -radix unsigned}} -subitemconfig {{/DVP_Capture_tb/DVP_Capture/Hcount[11]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[10]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[9]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[8]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[7]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[6]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[5]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[4]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[3]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[2]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[1]} {-color White -height 15 -radix unsigned} {/DVP_Capture_tb/DVP_Capture/Hcount[0]} {-color White -height 15 -radix unsigned}} /DVP_Capture_tb/DVP_Capture/Hcount
+add wave -noupdate -expand -group Signal -color White -radix unsigned /DVP_Capture_tb/DVP_Capture/Vcount
+add wave -noupdate -expand -group Signal -radix unsigned /DVP_Capture_tb/DVP_Capture/FrameCnt
+add wave -noupdate -expand -group Signal /DVP_Capture_tb/DVP_Capture/dump_frame
+TreeUpdate [SetDefaultTree]
+WaveRestoreCursors {{Cursor 1} {238932 ns} 0}
+quietly wave cursor active 1
+configure wave -namecolwidth 150
+configure wave -valuecolwidth 100
+configure wave -justifyvalue left
+configure wave -signalnamewidth 1
+configure wave -snapdistance 10
+configure wave -datasetprefix 0
+configure wave -rowmargin 4
+configure wave -childrowmargin 2
+configure wave -gridoffset 0
+configure wave -gridperiod 1
+configure wave -griddelta 40
+configure wave -timeline 0
+configure wave -timelineunits ns
+update
+WaveRestoreZoom {286310 ns} {335496 ns}

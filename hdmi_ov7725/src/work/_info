@@ -1,0 +1,519 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/modeltech64_10.6d/examples
+T_opt
+!s110 1768118566
+VR7TRWd5JTzncHmKmY]4mC0
+04 16 4 work roi_osd_box_4_tb fast 0
+=1-60189548d0ad-69635926-167-1144
+Z1 o-quiet -auto_acc_if_foreign -work work -L gw5a -Lf gw5a +acc
+Z2 tCvgOpt 0
+n@_opt
+Z3 OL;O;10.6d;65
+R0
+T_opt1
+!s110 1768122975
+V[[2FiT1=Qo`c2aIf[Fd^J2
+04 17 4 work room_auto_ctrl_tb fast 0
+=1-60189548d0ad-69636a5f-1e9-348c
+R1
+R2
+n@_opt1
+R3
+R0
+vAES128
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 hBY]kk2nIk2bKjl0TKQ=P1
+I_=a30Vd6LaIO_mS>6BH@E0
+Z5 dD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src
+w1766329258
+8E:/Pass/module/eth_send_test/src/AES128.v
+FE:/Pass/module/eth_send_test/src/AES128.v
+L0 3
+Z6 OL;L;10.6d;65
+!s108 1768289274.000000
+!s107 E:/Pass/module/eth_send_test/src/AES128.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/AES128.v|
+!i113 0
+Z7 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@a@e@s128
+vAES128_decrypt
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 :V82hz[SRjc<P_B97Af>_3
+I2IB@3H]TSKPnV`<`_0X0_2
+R5
+w1766329178
+8E:/Pass/module/eth_send_test/src/AES128_decrypt.v
+FE:/Pass/module/eth_send_test/src/AES128_decrypt.v
+L0 3
+R6
+Z8 !s108 1768289275.000000
+!s107 E:/Pass/module/eth_send_test/src/AES128_decrypt.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/AES128_decrypt.v|
+!i113 0
+R7
+R2
+n@a@e@s128_decrypt
+vAES128_encrypt
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 ZDfScNT1HHUMz5K5@EPfa3
+IKiGI@2;>0giH:>dzT9P9:0
+R5
+w1766329246
+8E:/Pass/module/eth_send_test/src/AES128_encrypt.v
+FE:/Pass/module/eth_send_test/src/AES128_encrypt.v
+L0 3
+R6
+R8
+!s107 E:/Pass/module/eth_send_test/src/AES128_encrypt.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/AES128_encrypt.v|
+!i113 0
+R7
+R2
+n@a@e@s128_encrypt
+vCRC32_D8
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 8mi:SVeE0Cg0^RQhGCZUP1
+IRYK8XB;MP9I:QB0U?b30I2
+R5
+w1689576796
+8E:/Pass/module/eth_send_test/src/CRC32_D8.v
+FE:/Pass/module/eth_send_test/src/CRC32_D8.v
+L0 2
+R6
+R8
+!s107 E:/Pass/module/eth_send_test/src/CRC32_D8.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/CRC32_D8.v|
+!i113 0
+R7
+R2
+n@c@r@c32_@d8
+veth_send
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 Bz4L=OPkVKhH?MPzC022?0
+INz@:LXOPR`Xa[7TG4PcXF0
+R5
+w1689576802
+8E:/Pass/module/eth_send_test/src/eth_send.v
+FE:/Pass/module/eth_send_test/src/eth_send.v
+L0 2
+R6
+R8
+!s107 E:/Pass/module/eth_send_test/src/eth_send.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/eth_send.v|
+!i113 0
+R7
+R2
+veth_send_test
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 2b1VFH`B`fnZz7em]Loe_3
+I7MM16Kj9@^Zm5LBj;Z^`o2
+R5
+w1766457098
+8E:/Pass/module/eth_send_test/src/eth_send_test.v
+FE:/Pass/module/eth_send_test/src/eth_send_test.v
+L0 3
+R6
+R8
+!s107 E:/Pass/module/eth_send_test/src/eth_send_test.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/eth_send_test.v|
+!i113 0
+R7
+R2
+vfifo_mem
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 ?@]Uf<5EUHZHmXCBSNb:^2
+ICE5T6m]Ta0Db1fLJ?FgUG3
+R5
+w1766399664
+8E:/Pass/module/eth_send_test/src/fifo_mem.v
+FE:/Pass/module/eth_send_test/src/fifo_mem.v
+L0 3
+R6
+R8
+!s107 E:/Pass/module/eth_send_test/src/fifo_mem.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/fifo_mem.v|
+!i113 0
+R7
+R2
+vinvmixcolumns
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 RclVV<ZYhgYBEF`dXVNYi0
+IWjgO4LNKV01h;l^JdjXMM1
+R5
+w1766329266
+8E:/Pass/module/eth_send_test/src/invmixcolumns.v
+FE:/Pass/module/eth_send_test/src/invmixcolumns.v
+L0 3
+R6
+R8
+!s107 E:/Pass/module/eth_send_test/src/invmixcolumns.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/invmixcolumns.v|
+!i113 0
+R7
+R2
+vinvsbox
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 0DCBcWVZV3g<IRO56GSHU2
+IEWWB4cJkT4zdBg514V]5V2
+R5
+w1766329282
+8E:/Pass/module/eth_send_test/src/invsbox.v
+FE:/Pass/module/eth_send_test/src/invsbox.v
+L0 3
+R6
+R8
+!s107 E:/Pass/module/eth_send_test/src/invsbox.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/invsbox.v|
+!i113 0
+R7
+R2
+vinvshiftrows
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 Y>0oO_ZNT@;[[2ROfQ2nl2
+IeF<gXeQ83OBL62bBn3N7f2
+R5
+w1766329290
+8E:/Pass/module/eth_send_test/src/invshiftrows.v
+FE:/Pass/module/eth_send_test/src/invshiftrows.v
+L0 3
+R6
+Z9 !s108 1768289276.000000
+!s107 E:/Pass/module/eth_send_test/src/invshiftrows.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/invshiftrows.v|
+!i113 0
+R7
+R2
+vinvsubbytes
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 :253F@KDbSU7C::bXSl<:2
+I<ZaH?PYkQoSW0legZO_mX2
+R5
+w1766329370
+8E:/Pass/module/eth_send_test/src/invsubbytes.v
+FE:/Pass/module/eth_send_test/src/invsubbytes.v
+L0 3
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/src/invsubbytes.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/invsubbytes.v|
+!i113 0
+R7
+R2
+vkeyexpand
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 0Pb6l=87K:D=1n8R3NaUa0
+I__RA?zibSP7^D80T@Z`gI2
+R5
+w1766329362
+8E:/Pass/module/eth_send_test/src/keyexpand.v
+FE:/Pass/module/eth_send_test/src/keyexpand.v
+L0 3
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/src/keyexpand.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/keyexpand.v|
+!i113 0
+R7
+R2
+vmixcolumns
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 XMd>6P9:?Z1H7@>K01n_G3
+Ih;4EPmTLVcHBiTg7I7XW81
+R5
+w1766329306
+8E:/Pass/module/eth_send_test/src/mixcolumns.v
+FE:/Pass/module/eth_send_test/src/mixcolumns.v
+L0 3
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/src/mixcolumns.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/mixcolumns.v|
+!i113 0
+R7
+R2
+vroi_osd_box_4
+Z10 !s110 1768118528
+!i10b 1
+!s100 233K<U8cSI_W]dJ7@IB660
+I8IQG:d]N?aIMFg7RbW6WL3
+R4
+R5
+w1768105338
+8D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4.v
+FD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4.v
+L0 1
+R6
+r1
+!s85 0
+31
+Z11 !s108 1768118528.000000
+!s107 D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4.v|
+!i113 0
+R7
+R2
+vroi_osd_box_4_tb
+R10
+!i10b 1
+!s100 >hBKWMUecc^bU;:_SEZnX3
+ILJIV5A?a:zBiXGk3Ya_[c3
+R4
+R5
+w1768118210
+8D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4_tb.v
+FD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4_tb.v
+L0 3
+R6
+r1
+!s85 0
+31
+R11
+!s107 D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4_tb.v|
+!i113 0
+R7
+R2
+vroom_auto_ctrl
+Z12 !s110 1768122915
+!i10b 1
+!s100 EMz2d;Ai4N2aL18n:RCLl1
+IoL7o?`nFOLNgzmFLP0aFd2
+R4
+R5
+w1768122718
+Z13 8D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl.v
+Z14 FD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl.v
+L0 1
+R6
+r1
+!s85 0
+31
+Z15 !s108 1768122915.000000
+Z16 !s107 D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl.v|
+Z17 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl.v|
+!i113 0
+R7
+R2
+vroom_auto_ctrl_fan_light
+!s110 1768122682
+!i10b 1
+!s100 PRfhQXeZMGoKNKRHISBj50
+I8iZbkbKU>ni6?emYMZ@?A2
+R4
+R5
+w1768062312
+R13
+R14
+L0 1
+R6
+r1
+!s85 0
+31
+!s108 1768122682.000000
+R16
+R17
+!i113 0
+R7
+R2
+vroom_auto_ctrl_tb
+R12
+!i10b 1
+!s100 RfnmHGCYzaebdgF6?DFUH2
+Ig3ZDo>`CN4SecFB?i6G;N1
+R4
+R5
+w1768122556
+8D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl_tb.v
+FD:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl_tb.v
+L0 3
+R6
+r1
+!s85 0
+31
+R15
+!s107 D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl_tb.v|
+!i113 0
+R7
+R2
+vsbox
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 Ee0TR=CFdkYHIXgQ@N`IC2
+IkE6RKaSLBOA34Al3YScZn0
+R5
+w1766329312
+8E:/Pass/module/eth_send_test/src/sbox.v
+FE:/Pass/module/eth_send_test/src/sbox.v
+L0 3
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/src/sbox.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/sbox.v|
+!i113 0
+R7
+R2
+vshiftrows
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 AH`CM;;7R;6<^C:eQNPnn0
+I0QzH3cCLma[J;E[RnfTOR0
+R5
+w1766329320
+8E:/Pass/module/eth_send_test/src/shiftrows.v
+FE:/Pass/module/eth_send_test/src/shiftrows.v
+L0 3
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/src/shiftrows.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/shiftrows.v|
+!i113 0
+R7
+R2
+vsubbytes
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 L;j;]R==7Mz3Vm9zYi13S1
+IgOcN9Pe6g[i5_Un`G^2T<0
+R5
+w1766329328
+8E:/Pass/module/eth_send_test/src/subbytes.v
+FE:/Pass/module/eth_send_test/src/subbytes.v
+L0 3
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/src/subbytes.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/subbytes.v|
+!i113 0
+R7
+R2
+vtb_eth_send_test
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 SfXFl5j`b0oYldgYbneWm3
+IJ<ZAAI:B7VBYRf6K7nE]L0
+R5
+w1766457868
+8E:/Pass/module/eth_send_test/verifi/tb_eth_send_test.v
+FE:/Pass/module/eth_send_test/verifi/tb_eth_send_test.v
+L0 3
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/verifi/tb_eth_send_test.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/verifi/tb_eth_send_test.v|
+!i113 0
+R7
+R2
+vuart_aes128_top
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 >`lIS:nF]@[lV_EdW0Za>2
+IC_3?^Wab<PI<Ae[IR44P^3
+R5
+w1766401818
+8E:/Pass/module/eth_send_test/src/uart_aes128_top.v
+FE:/Pass/module/eth_send_test/src/uart_aes128_top.v
+L0 3
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/src/uart_aes128_top.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/uart_aes128_top.v|
+!i113 0
+R7
+R2
+vuart_rx
+R4
+r1
+!s85 0
+31
+!i10b 1
+!s100 E=]CN:;B^Yk[6Ga1[UZnY0
+IJa1Tb1JbjFVkm7KcRBdW62
+R5
+w1766399518
+8E:/Pass/module/eth_send_test/src/uart_rx.v
+FE:/Pass/module/eth_send_test/src/uart_rx.v
+L0 1
+R6
+R9
+!s107 E:/Pass/module/eth_send_test/src/uart_rx.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|E:/Pass/module/eth_send_test/src/uart_rx.v|
+!i113 0
+R7
+R2

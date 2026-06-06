@@ -1,0 +1,140 @@
+# Reading C:/modeltech64_10.6d/tcl/vsim/pref.tcl
+# //  ModelSim SE-64 10.6d Feb 24 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# OpenFile D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/sim/DVP_Capture.mpf
+# Loading project DVP_Capture
+vsim -L gw5a -Lf gw5a work.DVP_Capture_tb -voptargs=+acc
+# vsim -L gw5a -Lf gw5a work.DVP_Capture_tb -voptargs="+acc" 
+# Start time: 22:51:41 on Dec 24,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.DVP_Capture_tb(fast)
+# Loading work.DVP_Capture(fast)
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Xaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(30).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Yaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(31).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/Rst_n
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/PCLK
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/Vsync
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/Href
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/Data
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/ImageState
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/DataValid
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/DataPixel
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/DataHs
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/DataVs
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/Xaddr
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/Yaddr
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/r_Vsync
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/r_Href
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/r_Data
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/r_DataPixel
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/r_DataValid
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/r_DataHs
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/r_DataVs
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/Hcount
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/Vcount
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/FrameCnt
+add wave -position end  sim:/DVP_Capture_tb/DVP_Capture/dump_frame
+run -all
+# ** Note: $stop    : D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(86)
+#    Time: 392405 ns  Iteration: 0  Instance: /DVP_Capture_tb
+# Break in Module DVP_Capture_tb at D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v line 86
+run -all
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/sim/wave_dvp
+run -all
+# Break key hit
+# Break key hit
+run
+run
+run
+run
+run
+restart
+# Break key hit
+# Break key hit
+# Break key hit
+run -all
+run -continue
+# Break key hit
+# Break in Module DVP_Capture_tb at D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v line 53
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.DVP_Capture_tb(fast)
+# Loading work.DVP_Capture(fast)
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Xaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(30).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Yaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(31).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+run -all
+# ** Note: $stop    : D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(86)
+#    Time: 392405 ns  Iteration: 0  Instance: /DVP_Capture_tb
+# Break in Module DVP_Capture_tb at D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v line 86
+run -all
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.DVP_Capture_tb(fast)
+# Loading work.DVP_Capture(fast)
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Xaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(30).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Yaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(31).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+run -all
+# ** Note: $stop    : D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(86)
+#    Time: 392405 ns  Iteration: 0  Instance: /DVP_Capture_tb
+# Break in Module DVP_Capture_tb at D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v line 86
+run -all
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.DVP_Capture_tb(fast)
+# Loading work.DVP_Capture(fast)
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Xaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(30).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Yaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(31).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+run -all
+# ** Note: $stop    : D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(86)
+#    Time: 392405 ns  Iteration: 0  Instance: /DVP_Capture_tb
+# Break in Module DVP_Capture_tb at D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v line 86
+run -all
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.DVP_Capture_tb(fast)
+# Loading work.DVP_Capture(fast)
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Xaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(30).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Yaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(31).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+run -all
+# ** Note: $stop    : D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(86)
+#    Time: 392405 ns  Iteration: 0  Instance: /DVP_Capture_tb
+# Break in Module DVP_Capture_tb at D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v line 86
+run -all
+restart
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.DVP_Capture_tb(fast)
+# Loading work.DVP_Capture(fast)
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Xaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(30).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+# ** Warning: (vsim-3015) D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(36): [PCDPC] - Port size (11) does not match connection size (12) for port 'Yaddr'. The port definition is at: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v(31).
+#    Time: 0 ns  Iteration: 0  Instance: /DVP_Capture_tb/DVP_Capture File: D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v
+run -all
+# ** Note: $stop    : D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v(86)
+#    Time: 392405 ns  Iteration: 0  Instance: /DVP_Capture_tb
+# Break in Module DVP_Capture_tb at D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/DVP_Capture/DVP_Capture_tb.v line 86
+run -all
+# Causality operation skipped due to absence of debug database file
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay/hdmi_ov7725/src/sim/wave_dvp
+# End time: 00:57:34 on Dec 25,2025, Elapsed time: 2:05:53
+# Errors: 0, Warnings: 1

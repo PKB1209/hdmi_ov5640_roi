@@ -1,0 +1,12 @@
+-d D:\DATN\do_an\hdmi_ov7725_roi_detect_room_bg_relay_final_2\hdmi_ov7725\impl\gwsynthesis\hdmi_ov7725.vg
+-p GW5A-25A-UBGA324-2
+-pn GW5A-LV25UG324C2/I1
+-cst D:\DATN\do_an\hdmi_ov7725_roi_detect_room_bg_relay_final_2\hdmi_ov7725\src\pinout.cst
+-cfg D:\DATN\do_an\hdmi_ov7725_roi_detect_room_bg_relay_final_2\hdmi_ov7725\impl\pnr\device.cfg
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-correct_hold 1
+-route_maxfan 23

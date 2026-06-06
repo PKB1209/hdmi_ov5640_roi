@@ -1,0 +1,246 @@
+[
+ {
+  "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 137,
+    "InstName" : "u_btn_cam",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/btn_debounce.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "btn_debounce"
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 158,
+    "InstName" : "Camera_PLL",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/camera_pll/camera_pll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Camera_PLL"
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 164,
+    "InstName" : "Gowin_PLL",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/gowin_pll/gowin_pll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_PLL"
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 183,
+    "InstName" : "u_btn_bg",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/btn_debounce.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "btn_debounce"
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 215,
+    "InstName" : "camera_init",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/camera_init/camera_init.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "camera_init",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/camera_init/camera_init.v",
+      "InstLine" : 66,
+      "InstName" : "ov5640_init_table_rgb_inst",
+      "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/camera_init/ov5640_init_table_rgb.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "ov5640_init_table_rgb"
+     },
+     {
+      "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/camera_init/camera_init.v",
+      "InstLine" : 119,
+      "InstName" : "i2c_control",
+      "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/camera_init/i2c_control/i2c_control.v",
+      "ModuleLine" : 3,
+      "ModuleName" : "i2c_control",
+      "SubInsts" : [
+       {
+        "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/camera_init/i2c_control/i2c_control.v",
+        "InstLine" : 49,
+        "InstName" : "i2c_bit_shift",
+        "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/camera_init/i2c_control/i2c_bit_shift.v",
+        "ModuleLine" : 3,
+        "ModuleName" : "i2c_bit_shift"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 230,
+    "InstName" : "DVP_Capture",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/DVP_Capture/DVP_Capture.v",
+    "ModuleLine" : 2,
+    "ModuleName" : "DVP_Capture"
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 265,
+    "InstName" : "ddr3_ctrl_2port",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_ctrl_2port/ddr3_ctrl_2port.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "ddr3_ctrl_2port",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_ctrl_2port/ddr3_ctrl_2port.v",
+      "InstLine" : 60,
+      "InstName" : "fifo_ddr3_adapter",
+      "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_ctrl_2port/fifo_ddr3_adapter.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "fifo_ddr3_adapter",
+      "SubInsts" : [
+       {
+        "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_ctrl_2port/fifo_ddr3_adapter.v",
+        "InstLine" : 379,
+        "InstName" : "rd_data_fifo",
+        "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/rd_data_fifo/rd_data_fifo.v",
+        "ModuleLine" : 1424,
+        "ModuleName" : "rd_data_fifo",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/rd_data_fifo/rd_data_fifo.v",
+          "InstLine" : 1455,
+          "InstName" : "fifo_inst",
+          "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/rd_data_fifo/rd_data_fifo.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "~fifo.rd_data_fifo"
+         }
+        ]
+       },
+       {
+        "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_ctrl_2port/fifo_ddr3_adapter.v",
+        "InstLine" : 396,
+        "InstName" : "wr_data_fifo",
+        "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/wr_data_fifo/wr_data_fifo.v",
+        "ModuleLine" : 791,
+        "ModuleName" : "wr_data_fifo",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/wr_data_fifo/wr_data_fifo.v",
+          "InstLine" : 822,
+          "InstName" : "fifo_inst",
+          "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/wr_data_fifo/wr_data_fifo.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "~fifo.wr_data_fifo"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_ctrl_2port/ddr3_ctrl_2port.v",
+      "InstLine" : 93,
+      "InstName" : "your_instance_name",
+      "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_memory_interface/ddr3_memory_interface.v",
+      "ModuleLine" : 21564,
+      "ModuleName" : "DDR3_Memory_Interface_Top",
+      "SubInsts" : [
+       {
+        "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_memory_interface/ddr3_memory_interface.v",
+        "InstLine" : 21649,
+        "InstName" : "gw3_top",
+        "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/ddr3_memory_interface/ddr3_memory_interface.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "~GW_DDR3_PHY_MC.DDR3_Memory_Interface_Top"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 306,
+    "InstName" : "disp_driver",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/disp_driver.v",
+    "ModuleLine" : 4,
+    "ModuleName" : "disp_driver"
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 347,
+    "InstName" : "u_roi_osd_box_4",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/roi_osd_box_4.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "roi_osd_box_4"
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 372,
+    "InstName" : "u_room_auto_ctrl2",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/room_auto_ctrl.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "room_auto_ctrl"
+   },
+   {
+    "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/top.v",
+    "InstLine" : 381,
+    "InstName" : "u_dvi_encoder",
+    "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+    "ModuleLine" : 4,
+    "ModuleName" : "dvi_encoder",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+      "InstLine" : 25,
+      "InstName" : "encb",
+      "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+      "ModuleLine" : 76,
+      "ModuleName" : "encode"
+     },
+     {
+      "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+      "InstLine" : 36,
+      "InstName" : "encg",
+      "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+      "ModuleLine" : 76,
+      "ModuleName" : "encode"
+     },
+     {
+      "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+      "InstLine" : 47,
+      "InstName" : "encr",
+      "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+      "ModuleLine" : 76,
+      "ModuleName" : "encode"
+     },
+     {
+      "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+      "InstLine" : 59,
+      "InstName" : "serdes_4b_10to1_inst",
+      "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+      "ModuleLine" : 208,
+      "ModuleName" : "serdes_4b_10to1",
+      "SubInsts" : [
+       {
+        "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+        "InstLine" : 281,
+        "InstName" : "Gowin_DDR_1",
+        "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/gowin_ddr/gowin_ddr.v",
+        "ModuleLine" : 9,
+        "ModuleName" : "Gowin_DDR"
+       },
+       {
+        "InstFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/vga/dvi_encoder.v",
+        "InstLine" : 288,
+        "InstName" : "Gowin_DDR_2",
+        "ModuleFile" : "D:/DATN/do_an/hdmi_ov7725_roi_detect_room_bg_relay_final_2/hdmi_ov7725/src/gowin_ddr/gowin_ddr.v",
+        "ModuleLine" : 9,
+        "ModuleName" : "Gowin_DDR"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]
